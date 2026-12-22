@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Açı: reklam açısı üretici</title>
+<meta name="description" content="Bir ürün, beş psikolojik açı. Reklam metni, landing page başlığı ve sağlık reklamı ön kontrolü.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="band">
+  <div class="wrap top">
+    <form id="form">
+      <h1>Bir ürün, beş açı</h1>
+      <p>Aynı ürünü güven, aidiyet, statü, kayıp ve merak üzerinden anlat. Hangisinin neden işleyebileceğini gör.</p>
+      <label for="product">Ürün</label>
+      <textarea id="product" rows="3" minlength="10" maxlength="600" required></textarea>
+      <label for="audience">Kitle</label>
+      <textarea id="audience" rows="2" minlength="3" maxlength="300" required></textarea>
+      <div class="pair">
+        <div><label for="market">Pazar</label>
+          <select id="market">
+            <option value="general">Genel</option>
+            <option value="health_tr">Sağlık, Türkiye</option>
+            <option value="health_abroad">Sağlık, yurt dışı</option>
+          </select></div>
+        <div><label for="language">Metin dili</label>
+          <select id="language"><option value="tr">Türkçe</option><option value="en">İngilizce</option></select></div>
+      </div>
+      <div id="codebox" hidden><label for="code">Demo kodu</label><input id="code" autocomplete="off"></div>
+      <div class="actions">
+        <button id="go" type="submit">Beş açı üret</button>
+        <button id="ex1" type="button" class="link">Örnek: fırın</button>
+        <button id="ex2" type="button" class="link">Örnek: diş tedavisi</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+    <svg id="fan" viewBox="0 0 600 330" role="tablist" aria-label="Açılar"></svg>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap">
+    <p id="notice" hidden></p>
+    <div class="head"><h2 id="name"></h2><span id="tag"></span>
+      <button id="csv" type="button" class="link">Beşini CSV indir</button></div>
+    <div class="cols">
+      <section class="ad" aria-label="Reklam metni">
+        <label for="headline">Başlık <span data-n="headline"></span></label><textarea id="headline" rows="1"></textarea>
+        <label for="body">Metin <span data-n="body"></span></label><textarea id="body" rows="3"></textarea>
+        <label for="cta">Düğme</label><textarea id="cta" rows="1"></textarea>
+        <label for="landing_headline">Sayfa başlığı</label><textarea id="landing_headline" rows="2"></textarea>
+        <button id="copy" type="button">Metni kopyala</button>
+      </section>
+      <section class="notes">
+        <div id="flags" aria-live="polite"></div>
+        <h3>Neden işleyebilir</h3><p id="why"></p>
+        <h3>Nerede ters teper</h3><p id="risk"></p>
+        <h3>Nasıl test edilir</h3><p id="test"></p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="band"><div class="wrap">
+  <p>Kontrol, <a href="https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm">12 Kasım 2025 tarihli yönetmeliğe</a> göre kelime kalıplarını tarar. Hukuki görüş değildir ve her sorunu yakalamaz. Açıklamalar birer varsayımdır; doğrusunu test gösterir.</p>
+</div></footer>
+<script src="/static/samples.js"></script>
+<script src="/static/main.js"></script>
+</body>
+</html>
