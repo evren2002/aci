@@ -1,4 +1,4 @@
-"""Açı: reklam açısı üretici. Yerelde: uvicorn app:app --reload"""
+"""Açı: reklam metni atölyesi. Yerelde: uvicorn app:app --reload"""
 import hmac
 import os
 import time
@@ -11,6 +11,8 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+import abtest
+import analyze
 import generator
 import rules
 
@@ -35,6 +37,37 @@ class CheckIn(BaseModel):
     market: Market
 
 
+class AnalyzeIn(BaseModel):
+    headline: str = Field(default="", max_length=300)
+    body: str = Field(default="", max_length=1000)
+    cta: str = Field(default="", max_length=100)
+    landing_headline: str = Field(default="", max_length=300)
+    market: Market = "general"
+
+
+class PlanIn(BaseModel):
+    baseline: float = Field(ge=0.0005, le=0.9)
+    lift: float = Field(ge=0.01, le=5)
+    daily: int = Field(ge=1, le=100_000_000)
+    variants: int = Field(ge=2, le=5)
+
+
+class ResultIn(BaseModel):
+    visitors_a: int = Field(ge=1, le=10**9)
+    conversions_a: int = Field(ge=0, le=10**9)
+    visitors_b: int = Field(ge=1, le=10**9)
+    conversions_b: int = Field(ge=0, le=10**9)
+
+
+@app.middleware("http")
+async def only_own_files(request: Request, call_next):
+    """Tarayıcı yalnızca bu sitenin dosyalarını çalıştırsın: dış betik, izleyici ve yazı tipi yok."""
+    response = await call_next(request)
+    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
+
+
 def ai_enabled() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
@@ -49,12 +82,35 @@ def limit(ip: str) -> None:
 
 @app.get("/api/config")
 def config():
-    return {"ai": ai_enabled(), "code_required": bool(os.environ.get("DEMO_CODE")), "notices": rules.NOTICES}
+    return {"ai": ai_enabled(), "code_required": bool(os.environ.get("DEMO_CODE")), "notices": rules.NOTICES,
+            "platforms": analyze.PLATFORMS,
+            "angles": {k: {f: a[f] for f in ("name", "idea", "ask", "risk")} for k, a in analyze.ANGLES.items()}}
 
 
 @app.post("/api/check")
 def check(body: CheckIn):
     return {"flags": rules.check(body.text, body.market)}
+
+
+@app.post("/api/analyze")
+def analyze_copy(body: AnalyzeIn):
+    return analyze.analyze(body.model_dump(exclude={"market"}), body.market)
+
+
+@app.post("/api/ab/plan")
+def ab_plan(body: PlanIn):
+    try:
+        return abtest.plan(body.baseline, body.lift, body.daily, body.variants)
+    except ValueError as e:
+        raise HTTPException(400, str(e)) from e
+
+
+@app.post("/api/ab/result")
+def ab_result(body: ResultIn):
+    try:
+        return abtest.result(body.visitors_a, body.conversions_a, body.visitors_b, body.conversions_b)
+    except ValueError as e:
+        raise HTTPException(400, str(e)) from e
 
 
 @app.post("/api/generate")
