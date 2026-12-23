@@ -3,69 +3,163 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<title>Açı: reklam açısı üretici</title>
-<meta name="description" content="Bir ürün, beş psikolojik açı. Reklam metni, landing page başlığı ve sağlık reklamı ön kontrolü.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<title>Açı: reklam metni atölyesi</title>
+<meta name="description" content="Reklam metnini yapıştır: hangi psikolojik açıya yaslandığını, platform sınırlarına uyup uymadığını gör, sonra A/B testini planla.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-<header class="band">
-  <div class="wrap top">
-    <form id="form">
-      <h1>Bir ürün, beş açı</h1>
-      <p>Aynı ürünü güven, aidiyet, statü, kayıp ve merak üzerinden anlat. Hangisinin neden işleyebileceğini gör.</p>
-      <label for="product">Ürün</label>
-      <textarea id="product" rows="3" minlength="10" maxlength="600" required></textarea>
-      <label for="audience">Kitle</label>
-      <textarea id="audience" rows="2" minlength="3" maxlength="300" required></textarea>
+<a class="skip" href="#editor">Metin alanına geç</a>
+<header class="sun">
+  <nav class="wrap" aria-label="Bölümler">
+    <strong>Açı</strong>
+    <a href="#dene">Metnini dene</a><a href="#karsilastir">Beş açı</a><a href="#planla">Test planı</a>
+  </nav>
+</header>
+<main>
+
+<section id="dene" class="sun">
+  <div class="wrap hero">
+    <div id="editor">
+      <h1>Reklamın hangi açıdan konuşuyor?</h1>
+      <p>Metnini yaz ya da yapıştır. Yaslandığı duyguyu, sorunlu ifadeleri ve platformlara sığıp sığmadığını yazarken gör.</p>
+      <div class="chips" role="group" aria-label="Kurgusal örnek metinler">
+        <button type="button" data-draft="flawed">Kusurlu fırın ilanı</button>
+        <button type="button" data-draft="fixed">Düzeltilmiş hali</button>
+        <button type="button" data-draft="clinic">Kusurlu klinik ilanı</button>
+        <button type="button" data-draft="empty">Boş sayfa</button>
+      </div>
+      <p id="origin" class="origin"></p>
+      <label for="headline">Başlık <span id="n-headline"></span></label>
+      <div class="field big"><div class="marks" aria-hidden="true"></div><textarea id="headline" rows="1" maxlength="300"></textarea></div>
+      <label for="body">Metin <span id="n-body"></span></label>
+      <div class="field"><div class="marks" aria-hidden="true"></div><textarea id="body" rows="3" maxlength="1000"></textarea></div>
       <div class="pair">
-        <div><label for="market">Pazar</label>
-          <select id="market">
-            <option value="general">Genel</option>
-            <option value="health_tr">Sağlık, Türkiye</option>
-            <option value="health_abroad">Sağlık, yurt dışı</option>
-          </select></div>
+        <div><label for="cta">Düğme</label>
+          <div class="field"><div class="marks" aria-hidden="true"></div><textarea id="cta" rows="1" maxlength="100"></textarea></div></div>
+        <div><label for="brand">Marka adı</label><input id="brand" maxlength="60" autocomplete="off"></div>
+      </div>
+      <label for="landing_headline">Tıklayınca açılan sayfanın başlığı</label>
+      <div class="field"><div class="marks" aria-hidden="true"></div><textarea id="landing_headline" rows="1" maxlength="300"></textarea></div>
+      <label for="market">Pazar</label>
+      <select id="market">
+        <option value="general">Genel</option>
+        <option value="health_tr">Sağlık, Türkiye</option>
+        <option value="health_abroad">Sağlık, yurt dışı</option>
+      </select>
+      <p class="legend"><mark class="cue">açı ipucu</mark> <mark class="rule">sorunlu ifade</mark>
+        <button id="copy" type="button" class="link">Metni kopyala</button></p>
+    </div>
+    <div class="reading">
+      <svg id="fan" viewBox="-30 20 740 345" aria-hidden="true"></svg>
+      <div aria-live="polite"><h2 id="lead"></h2><p id="leadnote"></p></div>
+      <ul id="cues"></ul>
+      <p class="fine">Bu okuma kelime kalıplarına dayanır, anlamı okumaz. Başlıktaki ipucu iki sayılır. İroniyi ve görseli göremez.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-check">
+  <h2 id="h-check">Yayından önce</h2>
+  <p id="notice" hidden></p>
+  <p id="error" role="alert"></p>
+  <div id="findings"></div>
+</section>
+
+<section class="wrap" aria-labelledby="h-prev">
+  <h2 id="h-prev">Akışta nasıl durur?</h2>
+  <p>Temsili önizleme. Gerçek görünüm cihaza ve yerleşime göre değişir. Düğme yazısını Meta ve TikTok kendi hazır listesinden seçtirir.</p>
+  <div class="previews">
+    <article id="p-meta"><h3>Meta akışı</h3>
+      <div class="post"><div class="who"><i></i><div><b data-t="brand"></b><small>Sponsorlu</small></div></div>
+        <p class="clamp3" data-t="body"></p><div class="art"><span>Görsel 4:5</span></div>
+        <div class="bar"><b data-t="headline"></b><span class="btn" data-t="cta"></span></div></div>
+      <ul class="fit"></ul></article>
+    <article id="p-google"><h3>Google arama</h3>
+      <div class="serp"><small class="spon">Sponsorlu</small><div class="who"><i></i><div><b data-t="brand"></b><small>www.ornek.example</small></div></div>
+        <div class="title" data-t="headline"></div><p data-t="body"></p></div>
+      <ul class="fit"></ul>
+      <p class="fine">Google, senin yazdığın en az 3 başlık ve 2 açıklamadan kendi seçtiği birleşimi gösterir. Burada tek başlık ve tek açıklama var.</p></article>
+    <article id="p-tiktok"><h3>TikTok akışı</h3>
+      <div class="phone"><p class="over" data-t="headline"></p><div class="rail"><i></i><i></i><i></i></div>
+        <div class="cap"><b data-t="brand"></b><p class="clamp4" data-t="body"></p><span class="btn" data-t="cta"></span></div></div>
+      <ul class="fit"></ul>
+      <p class="fine">Başlık, videonun üstüne yazılan metin olarak gösteriliyor.</p></article>
+  </div>
+</section>
+
+<section id="karsilastir" class="tint">
+  <div class="wrap">
+    <h2>Aynı ürün, beş açı</h2>
+    <p id="ai-off">Bu sitede canlı yapay zekâ üretimi kapalı. Aşağıdakiler elle yazılmış, kurgusal örneklerdir; ürünler ve markalar gerçek değildir.</p>
+    <form id="form" hidden>
+      <div class="pair">
+        <div><label for="product">Ürün</label><textarea id="product" rows="4" minlength="10" maxlength="600" required></textarea></div>
+        <div><label for="audience">Kitle</label><textarea id="audience" rows="4" minlength="3" maxlength="300" required></textarea></div>
+      </div>
+      <div class="pair">
+        <div><label for="gen_market">Pazar</label>
+          <select id="gen_market"><option value="general">Genel</option><option value="health_tr">Sağlık, Türkiye</option><option value="health_abroad">Sağlık, yurt dışı</option></select></div>
         <div><label for="language">Metin dili</label>
           <select id="language"><option value="tr">Türkçe</option><option value="en">İngilizce</option></select></div>
       </div>
       <div id="codebox" hidden><label for="code">Demo kodu</label><input id="code" autocomplete="off"></div>
-      <div class="actions">
-        <button id="go" type="submit">Beş açı üret</button>
-        <button id="ex1" type="button" class="link">Örnek: fırın</button>
-        <button id="ex2" type="button" class="link">Örnek: diş tedavisi</button>
-      </div>
+      <button id="go" type="submit">Beş açı üret</button>
       <p id="status" role="status"></p>
     </form>
-    <svg id="fan" viewBox="0 0 600 330" role="tablist" aria-label="Açılar"></svg>
+    <div class="picker">
+      <div><label for="sample">Örnek ürün</label><select id="sample"></select></div>
+      <button id="csv" type="button" class="link">Beşini CSV indir</button>
+    </div>
+    <dl class="brief"><dt id="tag"></dt><dd id="b-product"></dd><dt>Kitle</dt><dd id="b-audience"></dd></dl>
+    <div id="table" role="table" aria-label="Beş açının karşılaştırması"></div>
   </div>
-</header>
-<main class="band">
+</section>
+
+<section id="planla">
   <div class="wrap">
-    <p id="notice" hidden></p>
-    <div class="head"><h2 id="name"></h2><span id="tag"></span>
-      <button id="csv" type="button" class="link">Beşini CSV indir</button></div>
-    <div class="cols">
-      <section class="ad" aria-label="Reklam metni">
-        <label for="headline">Başlık <span data-n="headline"></span></label><textarea id="headline" rows="1"></textarea>
-        <label for="body">Metin <span data-n="body"></span></label><textarea id="body" rows="3"></textarea>
-        <label for="cta">Düğme</label><textarea id="cta" rows="1"></textarea>
-        <label for="landing_headline">Sayfa başlığı</label><textarea id="landing_headline" rows="2"></textarea>
-        <button id="copy" type="button">Metni kopyala</button>
-      </section>
-      <section class="notes">
-        <div id="flags" aria-live="polite"></div>
-        <h3>Neden işleyebilir</h3><p id="why"></p>
-        <h3>Nerede ters teper</h3><p id="risk"></p>
-        <h3>Nasıl test edilir</h3><p id="test"></p>
-      </section>
+    <h2>Hangisi kazandı, nasıl anlarsın?</h2>
+    <p>Testten önce kaç kişiye ihtiyacın olduğunu hesapla. Bitince sonucu aşağıya yaz.</p>
+    <div class="two">
+      <form id="plan">
+        <h3>1. Neyi karşılaştırıyorsun?</h3>
+        <div class="pair"><div><label for="ha">A</label><select id="ha"></select></div><div><label for="hb">B</label><select id="hb"></select></div></div>
+        <p id="hypothesis"></p>
+        <h3>2. Sayıların</h3>
+        <div class="pair">
+          <div><label for="baseline">Şu anki dönüşüm oranı (%)</label><input id="baseline" type="number" inputmode="decimal" min="0.05" max="90" step="any" value="2" required></div>
+          <div><label for="lift">Yakalamak istediğin artış (%)</label><input id="lift" type="number" inputmode="decimal" min="1" max="500" step="any" value="20" required></div>
+          <div><label for="daily">Günlük ziyaretçi, toplam</label><input id="daily" type="number" inputmode="numeric" min="1" max="100000000" value="1500" required></div>
+          <div><label for="variants">Varyant sayısı (A dahil)</label><input id="variants" type="number" inputmode="numeric" min="2" max="5" value="2" required></div>
+        </div>
+      </form>
+      <div id="planout" aria-live="polite"></div>
+    </div>
+    <details><summary>Hesabın varsayımları</summary><ul>
+      <li>Artış görelidir: %2 oran ve %20 artış, %2,4 demektir; %22 değil.</li>
+      <li>%95 güven: gerçekte fark yokken "fark var" deme payı %5.</li>
+      <li>%80 güç: fark gerçekten yazdığın kadarsa onu yakalama olasılığı %80.</li>
+      <li>Trafik varyantlara eşit bölünür ve bir kişi hep aynı metni görür.</li>
+      <li>İkiden fazla varyantta her yeni metin A ile karşılaştırılır. Yanlış alarm artmasın diye %5'lik pay karşılaştırma sayısına bölünür (Bonferroni).</li>
+      <li>Formül, iki oranı karşılaştıran iki yönlü z testidir.</li></ul></details>
+
+    <h3 class="gap">3. Test bitti, sonuç ne diyor?</h3>
+    <div class="two">
+      <form id="result"><div class="pair">
+        <div><label for="va">A ziyaretçi</label><input id="va" type="number" inputmode="numeric" min="1" max="1000000000" value="10000" required></div>
+        <div><label for="ca">A dönüşüm</label><input id="ca" type="number" inputmode="numeric" min="0" max="1000000000" value="200" required></div>
+        <div><label for="vb">B ziyaretçi</label><input id="vb" type="number" inputmode="numeric" min="1" max="1000000000" value="10000" required></div>
+        <div><label for="cb">B dönüşüm</label><input id="cb" type="number" inputmode="numeric" min="0" max="1000000000" value="215" required></div>
+      </div><p class="fine">Kutulardaki sayılar uydurma başlangıç değerleridir. İki varyantlı test için geçerlidir.</p></form>
+      <div id="resultout" aria-live="polite"></div>
     </div>
   </div>
+</section>
 </main>
-<footer class="band"><div class="wrap">
-  <p>Kontrol, <a href="https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm">12 Kasım 2025 tarihli yönetmeliğe</a> göre kelime kalıplarını tarar. Hukuki görüş değildir ve her sorunu yakalamaz. Açıklamalar birer varsayımdır; doğrusunu test gösterir.</p>
-</div></footer>
-<script src="/static/samples.js"></script>
-<script src="/static/main.js"></script>
+<footer class="wrap">
+  <p>Sağlık kontrolü, <a href="https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm">12 Kasım 2025 tarihli yönetmeliğe</a> göre kelime kalıplarını tarar. Hukuki görüş değildir ve her sorunu yakalamaz. Açı açıklamaları birer varsayımdır; doğrusunu test gösterir.</p>
+  <p>Yazdığın metin kontrol için sunucuya gider ve uygulama tarafından kaydedilmez. İzleyici veya çerez yok.</p>
+</footer>
+<script type="module" src="/static/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,332 @@
+{
+ "bakery": {
+  "sector": "Gıda aboneliği",
+  "brand": "Örnek Fırın",
+  "market": "general",
+  "product": "Mahalle fırınından haftalık ekmek aboneliği. Ekşi mayalı, sabah 7'ye kadar kapıda. İlk hafta %20 indirimli.",
+  "audience": "Şehirde yaşayan, sabahları vakti olmayan 28-45 yaş çalışanlar",
+  "language": "tr",
+  "angles": {
+   "trust": {
+    "headline": "Ekmeğinde ne olduğunu bil",
+    "body": "Un, su, tuz, ekşi maya. Mahalle fırınında pişer, sabah 7'ye kadar kapında olur.",
+    "cta": "İçeriğe bak",
+    "landing_headline": "Dört malzeme, bir mahalle fırını",
+    "why": "Paketli ekmekte içerik belirsiz. Kısa ve kontrol edilebilir bir liste, uzun bir övgüden daha inandırıcı.",
+    "risk": "Kitlen içerikle ilgilenmiyorsa bilgi kuru kalır.",
+    "test": "Malzeme listesini gösteren görselle fırıncıyı gösteren görseli karşılaştır."
+   },
+   "belonging": {
+    "headline": "Mahalle fırını hâlâ burada",
+    "body": "Zincir marketten değil, sokağının fırınından. Ekmeğin her sabah tanıdık bir yerden gelsin.",
+    "cta": "Fırınla tanış",
+    "landing_headline": "Sokağının fırını, her sabah kapında",
+    "why": "Büyük şehirde yaşayan biri küçük aidiyetleri özler. Abonelik, mahalleyle kurulan bir bağa dönüşür.",
+    "risk": "Mahalle duygusu olmayan yeni sitelerde karşılık bulmayabilir.",
+    "test": "Semt adını kullanan başlıkla genel başlığı karşılaştır."
+   },
+   "status": {
+    "headline": "Sofranı sen seçersin",
+    "body": "İyi ekmek tesadüf değil, tercih. Ekşi mayalı ekmeğin, daha gün başlamadan kapında.",
+    "cta": "Aboneliği incele",
+    "landing_headline": "İyi sofra iyi ekmekle başlar",
+    "why": "Ürün, özenli yaşayan biri olma isteğine bağlanır. İnsan ekmekten çok o hali satın alır.",
+    "risk": "Fazla süslenirse ürün pahalı ve uzak algılanır.",
+    "test": "Hazır sofra fotoğrafıyla tek ekmek fotoğrafını karşılaştır."
+   },
+   "loss": {
+    "headline": "Sabahın 15 dakikası kimin?",
+    "body": "Ekmek sırası, park yeri, dönüş yolu. O süreyi geri al; ekmek 7'ye kadar kapında.",
+    "cta": "Nasıl işliyor?",
+    "landing_headline": "Sabahını fırın sırasında bırakma",
+    "why": "Zaten kaybedilen bir şeyi görünür kılar. Kayıp, aynı büyüklükteki kazançtan daha ağır hissedilir.",
+    "risk": "Sabah yürüyüşünü seven kitlede ters teper.",
+    "test": "Zaman kaybı mesajıyla yorgunluk mesajını karşılaştır."
+   },
+   "curiosity": {
+    "headline": "Ekmek neden iki gün dayanmaz?",
+    "body": "Cevap mayada. Ekşi mayanın farkını oku, ilk haftayı %20 indirimle dene.",
+    "cta": "Cevabı oku",
+    "landing_headline": "Ekmeğin neden çabuk bayatlıyor?",
+    "why": "Herkesin yaşadığı ama açıklamasını bilmediği bir durum. Zihin yarım kalan soruyu kapatmak ister.",
+    "risk": "Sayfa soruyu gerçekten cevaplamazsa güven kaybedersin.",
+    "test": "Soru başlığıyla cevabı doğrudan veren başlığı karşılaştır."
+   }
+  }
+ },
+ "language": {
+  "sector": "Eğitim uygulaması",
+  "brand": "Örnek Dil",
+  "market": "general",
+  "language": "tr",
+  "product": "Günde 10 dakikalık İngilizce konuşma pratiği uygulaması. Dersler iş hayatından diyaloglarla kurulu. İlk 7 gün ücretsiz, kart bilgisi istemez.",
+  "audience": "İngilizceyi anlayan ama toplantıda konuşmaktan çekinen 25-40 yaş çalışanlar",
+  "angles": {
+   "trust": {
+    "headline": "Önce dene, sonra karar ver",
+    "body": "7 gün ücretsiz deneme, kart bilgisi yok. İlk dersin içeriğini kaydolmadan da görebilirsin.",
+    "cta": "İlk dersi gör",
+    "landing_headline": "Dersin içeriğini kaydolmadan gör",
+    "why": "Bu kitle daha önce yarım bıraktığı kurslardan temkinli. Riski kaldırmak, 'etkili yöntem' demekten daha inandırıcı.",
+    "risk": "Deneme bitince ne olacağı açık yazılmazsa güven tersine döner.",
+    "test": "Kart istenmediğini başlıkta söylemekle metinde söylemeyi karşılaştır."
+   },
+   "belonging": {
+    "headline": "Anlayıp konuşamayan tek sen değilsin",
+    "body": "Toplantıda cümleyi kafasında kurup susanlar için. Senin gibi çalışanlarla aynı diyalogları çalış.",
+    "cta": "Aramıza katıl",
+    "landing_headline": "Toplantıda susanların konuşma pratiği",
+    "why": "Çekingenlik kişisel bir eksik gibi yaşanır. Ortak bir durum olarak anlatmak utancı azaltır.",
+    "risk": "Kitle kendini 'yetersiz' diye etiketlenmiş hissedebilir.",
+    "test": "Toplantı sahnesini iş görüşmesi sahnesiyle karşılaştır."
+   },
+   "status": {
+    "headline": "Toplantıda sözü sen al",
+    "body": "Söyleyecek fikrin var. Günde 10 dakika pratikle onu profesyonel bir İngilizceyle anlat.",
+    "cta": "Pratiğe başla",
+    "landing_headline": "Fikrini toplantıda kendin anlat",
+    "why": "Ürün dil bilgisine değil, toplantıda söz alan kişi olma isteğine bağlanır.",
+    "risk": "Terfi ya da maaş ima ederse tutulamayacak bir söz olur.",
+    "test": "'Söz al' mesajını 'akıcı konuş' mesajıyla karşılaştır."
+   },
+   "loss": {
+    "headline": "İyi fikrin toplantıda kaybolmasın",
+    "body": "Söylemediğin fikir not defterinde kalıyor. Günde 10 dakika konuşma pratiğiyle onu masaya koy.",
+    "cta": "10 dakika ayır",
+    "landing_headline": "Söylenmeyen fikirler toplantıda kaybolur",
+    "why": "Kaybı okuyanın bildiği somut bir ana bağlar; soyut bir 'geride kalma' korkusu kurmaz.",
+    "risk": "Suçlayıcı okunursa kitle kapanır.",
+    "test": "Kaybolan fikir mesajını kaçan zaman mesajıyla karşılaştır."
+   },
+   "curiosity": {
+    "headline": "Neden anlıyor ama konuşamıyorsun?",
+    "body": "Anlamak ve konuşmak ayrı beceriler. Aradaki farkı oku, ilk konuşma dersini ücretsiz dene.",
+    "cta": "Cevabı oku",
+    "landing_headline": "Anlamak ile konuşmak neden ayrı beceriler?",
+    "why": "Kitlenin kendine zaten sorduğu soru. Başlık onların cümlesiyle açılır.",
+    "risk": "Sayfa doğrudan satışa geçerse soru tuzak gibi görünür.",
+    "test": "Soru başlığını aynı bilgiyi düz cümleyle veren başlıkla karşılaştır."
+   }
+  }
+ },
+ "stock": {
+  "sector": "KOBİ yazılımı (B2B)",
+  "brand": "Örnek Stok",
+  "market": "general",
+  "language": "tr",
+  "product": "Küçük mağazalar için telefondan çalışan stok takip programı. Barkodu kamerayla okur, azalan ürünü haber verir. Excel listesini içeri alır.",
+  "audience": "Stoğunu defterde veya Excel'de tutan, 1-5 çalışanlı mağaza sahipleri",
+  "angles": {
+   "trust": {
+    "headline": "Excel listen olduğu gibi taşınır",
+    "body": "Listeni yükle, aktarılan her satırı onaylamadan önce gör. Verini istediğin gün geri indir.",
+    "cta": "Adımları gör",
+    "landing_headline": "Listeni üç adımda, kontrol ederek taşı",
+    "why": "B2B'de asıl korku geçiş sırasında veri kaybetmek. Süreci göstermek bu soruyu baştan cevaplar.",
+    "risk": "Karışık listelerde aktarım sorun çıkarırsa söz boşa düşer.",
+    "test": "Aktarım ekranı görselini ürün panosu görseliyle karşılaştır."
+   },
+   "belonging": {
+    "headline": "Küçük mağazanın dilinden anlar",
+    "body": "Depo müdürün yok, kasada da sen varsın. Senin gibi mağaza sahipleri için sade bir stok takibi.",
+    "cta": "Mağazana uyarla",
+    "landing_headline": "Kasada da depoda da olan mağaza sahipleri için",
+    "why": "Yazılımların çoğu büyük ekiplere konuşur. Günlük hali doğru tarif etmek 'bu benim için' dedirtir.",
+    "risk": "Büyümek isteyen mağaza 'küçük' kelimesinden hoşlanmayabilir.",
+    "test": "'Küçük mağaza' ifadesini 'tek kişilik ekip' ifadesiyle karşılaştır."
+   },
+   "status": {
+    "headline": "Mağazanı rakamlarla yönet",
+    "body": "Ne satıyor, ne bekliyor, neyi sipariş etmeli? Profesyonel bir stok düzeni telefonunda.",
+    "cta": "Panoyu incele",
+    "landing_headline": "Mağazanı tahminle değil rakamla yönet",
+    "why": "Esnaf değil işletmeci gibi hissetmek isteyen sahibine konuşur.",
+    "risk": "Rakamla arası iyi olmayan kitleye iş yükü gibi gelir.",
+    "test": "Pano görselini mağaza sahibinin portresiyle karşılaştır."
+   },
+   "loss": {
+    "headline": "Rafta olmayan ürün satılmaz",
+    "body": "Müşteri sordu, ürün bitmişti. Azalan stoğu önceden gör, o satışı kaçırma.",
+    "cta": "Uyarıları gör",
+    "landing_headline": "Biten ürünü müşteriden önce sen fark et",
+    "why": "Kayıp soyut değil: her mağaza sahibinin son hafta yaşadığı bir an.",
+    "risk": "Kaçan satışa uydurma bir tutar yazarsan inandırıcılığı biter.",
+    "test": "Kaçan satış mesajını fazla stok mesajıyla karşılaştır."
+   },
+   "curiosity": {
+    "headline": "Depoda en uzun ne bekliyor?",
+    "body": "Çoğu mağaza çok satanı bilir, bekleyeni bilmez. Kendi listende nasıl bulacağını oku.",
+    "cta": "Nasıl bulunur?",
+    "landing_headline": "Depoda bekleyen ürünü nasıl bulursun?",
+    "why": "Okuyanı kendi deposu hakkında düşündürür. Cevap işine hemen yarar.",
+    "risk": "Cevap yalnızca programı satın alınca çıkıyorsa kandırılmış hisseder.",
+    "test": "Bekleyen ürün sorusunu en çok satan ürün sorusuyla karşılaştır."
+   }
+  }
+ },
+ "bag": {
+  "sector": "E-ticaret",
+  "brand": "Örnek Çanta",
+  "market": "general",
+  "language": "tr",
+  "product": "Tamir edilebilen şehir tipi sırt çantası. Fermuar, askı ve toka ayrı satılıyor, evde değiştirilebiliyor. 14 gün içinde iade.",
+  "audience": "Her gün laptopla işe giden, sık çanta değiştirmekten sıkılan 25-45 yaş şehirliler",
+  "angles": {
+   "trust": {
+    "headline": "Yedek parçası olan çanta",
+    "body": "Fermuar, askı, toka: hepsi ayrı satılır, evde takılır. Beğenmezsen 14 gün içinde iade.",
+    "cta": "Parçaları gör",
+    "landing_headline": "Hangi parça nasıl değişir, burada",
+    "why": "'Dayanıklı' herkesin söylediği bir kelime. Yedek parça listesi aynı şeyi kanıtla söyler.",
+    "risk": "Parçalar stokta yoksa bütün vaat çöker.",
+    "test": "Parça görselini kullanım görseliyle karşılaştır."
+   },
+   "belonging": {
+    "headline": "Atmayıp tamir edenlere",
+    "body": "Bozulanı onarmayı sevenler birlikte daha az atıyor. Çantanın parçasını değiştir, yoluna devam et.",
+    "cta": "Tamir rehberine bak",
+    "landing_headline": "Atmak yerine tamir edenlerin çantası",
+    "why": "Tamir etmek bir değerdir. Metin, bu değeri paylaşan kişiyi adıyla çağırır.",
+    "risk": "Çevre dersi verir gibi okunursa iter.",
+    "test": "'Tamir edenler' kimliğini 'az eşyayla yaşayanlar' kimliğiyle karşılaştır."
+   },
+   "status": {
+    "headline": "Yıllandıkça sana yakışan çanta",
+    "body": "Sezonluk değil, kendi tarzın olan bir çanta. Parçası yenilenir, izi kalır.",
+    "cta": "Modeli incele",
+    "landing_headline": "Sezona göre değil, sana göre bir çanta",
+    "why": "Yeni almak yerine iyi bir şeyi uzun kullanmak da bir statü işaretidir.",
+    "risk": "Fazla ağır konuşursa ürün erişilmez görünür.",
+    "test": "Eskimiş çanta fotoğrafını yeni çanta fotoğrafıyla karşılaştır."
+   },
+   "loss": {
+    "headline": "Fermuar bozuldu, çanta çöp mü?",
+    "body": "Tek parça yüzünden bütün çanta boşa gidiyor. Bunda yalnızca fermuarı değiştirirsin.",
+    "cta": "Nasıl değişir?",
+    "landing_headline": "Bozulan fermuarı değiştir, çantayı atma",
+    "why": "Kayıp tanıdık: sağlam bir çantayı küçük bir parça yüzünden atmak.",
+    "risk": "Kitlenin çantası hiç bozulmadıysa mesaj boşta kalır.",
+    "test": "Fermuar örneğini askı örneğiyle karşılaştır."
+   },
+   "curiosity": {
+    "headline": "Çantada ilk ne bozulur?",
+    "body": "Cevap kumaş olmayabilir. Çantanı almadan önce bakman gereken üç yeri oku.",
+    "cta": "Üç yeri oku",
+    "landing_headline": "Çanta almadan önce bakılacak üç yer",
+    "why": "Satın almadan önce işe yarayan bir bilgi verir; marka, konuyu bilen taraf olur.",
+    "risk": "Kaynağı olmayan kesin bir istatistik eklersen dürüstlüğü bozulur.",
+    "test": "Soru başlığını 'üç yer' liste başlığıyla karşılaştır."
+   }
+  }
+ },
+ "health_tr": {
+  "sector": "Sağlık, Türkiye",
+  "brand": "Örnek Ağız Sağlığı",
+  "market": "health_tr",
+  "language": "tr",
+  "product": "Diş implantı hakkında hekimlerce hazırlanmış bilgilendirme rehberi: aşamalar, bakım ve hekime sorulacak sorular.",
+  "audience": "Diş eksiği olan, implantı duymuş ama süreci bilmeyen 40-65 yaş kişiler",
+  "angles": {
+   "trust": {
+    "headline": "İmplantın adımları, sırasıyla",
+    "body": "Muayene, planlama, işlem, iyileşme, bakım. Her aşamada ne olduğunu sade bir dille oku.",
+    "cta": "Rehberi oku",
+    "landing_headline": "İmplantın adımları ve her aşamada ne olduğu",
+    "why": "Bilinmeyen süreç ertelemeye yol açar. Sıralı bilgi, övgüye ihtiyaç duymadan güven verir.",
+    "risk": "Rehber bir kuruma yönlendirirse bilgilendirme olmaktan çıkar.",
+    "test": "Aşama listesini kısa bir çizimle karşılaştır."
+   },
+   "belonging": {
+    "headline": "Bu soruları herkes soruyor",
+    "body": "İmplant kaç aşamada yapılır, bakımı zor mu? Sık sorulan soruları ailenle birlikte oku.",
+    "cta": "Sorulara bak",
+    "landing_headline": "İmplant hakkında herkesin sorduğu sorular",
+    "why": "Soru sormaktan çekinen kişiye yalnız olmadığını gösterir. Hasta yorumu kullanmaz.",
+    "risk": "'Herkes yaptırıyor' anlamına kayarsa özendirme olur.",
+    "test": "'Herkes soruyor' ile 'ilk kez duyanlar için' başlığını karşılaştır."
+   },
+   "status": {
+    "headline": "Hekimine hazırlıklı git",
+    "body": "Doğru soruyu soran, kararını kendi verir. Muayene öncesi soru listeni profesyonel bir düzende hazırla.",
+    "cta": "Listeyi gör",
+    "landing_headline": "Muayeneye hazırlıklı gidenin soru listesi",
+    "why": "Statü görünüşten değil, kendi kararını veren kişi olmaktan gelir.",
+    "risk": "Gülüş ve güzellik vaadine kayarsa sorunlu olur.",
+    "test": "'Hazırlıklı git' ile 'doğru soruyu sor' başlığını karşılaştır."
+   },
+   "loss": {
+    "headline": "Sormayı unuttuğun soru kalmasın",
+    "body": "Muayenede akla gelmeyen soru eve dönünce gelir. Listeyi önceden oku, unutma.",
+    "cta": "Soruları oku",
+    "landing_headline": "Muayenede unutulan sorular",
+    "why": "Kaybı sağlık korkusuna değil, boşa giden bir görüşmeye bağlar.",
+    "risk": "Hastalık ilerler gibi bir uyarı eklenirse kaygı diline kayar.",
+    "test": "Unutulan soru mesajını zaman kazanma mesajıyla karşılaştır."
+   },
+   "curiosity": {
+    "headline": "İmplant neden aşamalı yapılır?",
+    "body": "Cevap kemiğin iyileşmesinde. Aşamaların arasında ne olduğunu rehberde oku.",
+    "cta": "Cevabı oku",
+    "landing_headline": "İmplant neden tek seferde bitmeyebilir?",
+    "why": "Kitlenin gerçek sorusu. Cevap, beklentiyi doğru yere çeker.",
+    "risk": "Kesin süre verirsen kişiden kişiye değişen bir konuda söz vermiş olursun.",
+    "test": "'Neden' sorusunu 'nasıl' sorusuyla karşılaştır."
+   }
+  }
+ },
+ "health_abroad": {
+  "sector": "Sağlık turizmi (İngilizce)",
+  "brand": "Example Dental",
+  "market": "health_abroad",
+  "product": "Dental implant treatment in Istanbul for patients travelling from abroad. Online first assessment, written treatment plan, 20% off for new patients this winter.",
+  "audience": "Adults aged 45-65 in Germany and the UK who postponed dental treatment",
+  "language": "en",
+  "angles": {
+   "trust": {
+    "headline": "See the plan before you fly",
+    "body": "Get a written treatment plan after an online assessment. Know each step before you book a flight.",
+    "cta": "See how it works",
+    "landing_headline": "Your treatment plan, in writing, before you travel",
+    "why": "Yurt dışında tedavide asıl engel belirsizlik. Yazılı plan, 'bize güvenin' demekten daha güçlü bir kanıt.",
+    "risk": "Plan sonradan değişirse kurulan güven tersine döner.",
+    "test": "Örnek plan görselini ekip fotoğrafıyla karşılaştır."
+   },
+   "belonging": {
+    "headline": "Others put it off too",
+    "body": "Postponing dental treatment is common. Read patient stories from people who travelled for theirs.",
+    "cta": "Read their stories",
+    "landing_headline": "You are not the only one who waited",
+    "why": "Erteleyen kişi utanır. Yalnız olmadığını görmek ilk adımı kolaylaştırır.",
+    "risk": "Belgeli izni olmayan hasta hikâyesi kullanılamaz.",
+    "test": "Hikâye başlığıyla 'erteleme normal' mesajını karşılaştır."
+   },
+   "status": {
+    "headline": "Smile in the photo this time",
+    "body": "For the ones who always stand at the edge of the picture. Find out which options fit you.",
+    "cta": "Explore options",
+    "landing_headline": "Back in the middle of the photo",
+    "why": "Dişten değil, kişinin geri dönmek istediği halinden konuşur.",
+    "risk": "Görünüş baskısı gibi okunursa kitleyi kırar.",
+    "test": "Aile fotoğrafı sahnesini iş toplantısı sahnesiyle karşılaştır."
+   },
+   "loss": {
+    "headline": "What does waiting cost you?",
+    "body": "Chewing on one side, skipping foods, planning around it. New patients get 20% off this winter.",
+    "cta": "Check your options",
+    "landing_headline": "The small things you stopped doing",
+    "why": "Alışılmış küçük kayıpları görünür yapar; sağlık korkusuna başvurmaz.",
+    "risk": "Tıbbi sonuç ima ederse kaygı diline kayar.",
+    "test": "Günlük hayat örneklerini indirim mesajıyla karşılaştır."
+   },
+   "curiosity": {
+    "headline": "Why do implants take months?",
+    "body": "It is mostly healing time, not chair time. See what happens between the two visits.",
+    "cta": "See the timeline",
+    "landing_headline": "What happens between visit one and visit two",
+    "why": "Kitlenin gerçekten sorduğu soru. Cevap, seyahat planını da kafada netleştirir.",
+    "risk": "Süre kişiye göre değişir; kesin takvim verme.",
+    "test": "Soru başlığını zaman çizelgesi görseliyle karşılaştır."
+   }
+  }
+ }
+}
