@@ -1,16 +1,17 @@
 # Açı
 
-A small workshop for ad copy: paste a text and see which of five persuasion angles it leans on, whether it fits each platform, which phrases are risky, and how long an A/B test would take. Health ads are checked against the Turkish regulation of 12 November 2025. The UI is in Turkish.
+Paste an ad and see which feeling it plays on, which words could get you in trouble, whether it fits on Meta, Google and TikTok, and how long an A/B test would take. The interface is in Turkish.
 
-Reklam metni yazan çok araç var. Açı, yazılmış metni okur: hangi duyguya yaslanıyor, nerede ters teper, hangi platforma sığmıyor ve işe yaradığını nasıl anlarsın? Bunların hiçbiri için yapay zekâ gerekmez.
+Reklam metni yazan çok araç var. Bu, yazılmış metne bakıyor: hangi duyguya oynuyor, nerede başını ağrıtır, platforma sığıyor mu?
 
-## Nasıl çalışır
+Dene: [evrendu.vercel.app/aci](https://evrendu.vercel.app/aci)
 
-1. **Metnini dene.** `analyze.py` açı ipuçlarını kelime kalıplarıyla arar (başlıktaki ipucu iki sayılır), `rules.py` riskli ifadeleri işaretler. Aynı metin hep aynı sonucu verir. Önizlemeler ve karakter sayıları yazarken değişir.
-2. **Beş açı.** Altı kurgusal ürünün beşer metni yan yana durur; her biri düzenlenebilir ve CSV olarak iner.
-3. **Test planı.** `abtest.py` varyant başına gereken ziyaretçiyi, süreyi ve biten testin güven aralığını hesaplar.
+## Nasıl çalışıyor
 
-İsteğe bağlı: `ANTHROPIC_API_KEY` varsa beş açı bölümünde üretim formu açılır. `generator.py` Claude API'yi bir kez çağırır, cevabın biçimi şemayla sabitlenir. Anahtar yoksa form görünmez ve site bunu açıkça söyler.
+- **Metin:** Kelimelere bakıyor (`analyze.py`, `rules.py`). Yapay zekâ yok, aynı metne hep aynı cevabı verir.
+- **Beş duygu:** Altı hayali ürün, her birine beş ayrı reklam.
+- **Test:** Kaç kişi ve kaç gün gerektiğini hesaplıyor, bitince sonucu okuyor (`abtest.py`).
+- **Yapay zekâ:** `ANTHROPIC_API_KEY` varsa kendi ürünün için beş reklam yazdırabiliyorsun (`generator.py`). Canlı sitede şu an kapalı.
 
 ## Platform sınırları ve kaynakları
 

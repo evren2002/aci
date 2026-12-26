@@ -19,32 +19,32 @@ PLATFORMS = {
 # Açı: fikir, kendine sorulacak soru, risk ve o açıyı ele veren kelime kalıpları (Türkçe, İngilizce)
 ANGLES = {
     "trust": {
-        "name": "Güven", "idea": "Belirsizliği azaltır: içerik, süreç, belge.",
-        "ask": "İddianı hangi somut bilgi kanıtlıyor?", "risk": "Kanıt yoksa boş övgü gibi okunur.",
+        "name": "Güven", "idea": "İnsanın içini rahatlatmaya çalışıyor.",
+        "ask": "Söylediğini gösterecek bir şeyin olsun: malzeme, belge, fotoğraf.", "risk": "Yoksa lafta kalır.",
         "cues": r"\bgüven|\bgaranti|\bşeffaf|\baçıkça|\byazılı|\bbelge|\bsertifika|\bkanıt|\biade|\bmalzeme|\biçeri(?:k|ğ)"
                 r"|\badım(?:ı|lar)|\bdene(?:me|yerek)|\bne olduğunu"
                 r"|\bwritten\b|\bcertif|\btransparen|\beach step|\bstep by step|\bproof|\brefund|\bguarantee|\btrust|\bthe plan\b"},
     "belonging": {
-        "name": "Aidiyet", "idea": "\"Benim gibi insanlar bunu seçiyor\" dedirtir.",
-        "ask": "Okuyan bu metinde kendi çevresini görüyor mu?", "risk": "Kitleyi yanlış tarif edersen dışarıda bırakır.",
+        "name": "Aidiyet", "idea": "“Bizden biri” hissi veriyor.",
+        "ask": "Okuyan kendini gerçekten o grupta görmeli.", "risk": "Görmezse üstüne alınmaz, geçer.",
         "cues": r"\bmahalle|\bsokağı|\bkomşu|\bbirlikte|\bbiz(?:im|e|den)?\b|\baramıza|\btopluluk|\baile(?:n|m|ce|ler)?\b|\bherkes"
                 r"|\b(?:senin|sizin) gibi|\byalnız değil|\btek sen değil|\btanıdık"
                 r"|\bothers\b|\btogether\b|\bcommunity|\bpeople like you|\bnot the only|\bnot alone|\btheir stories|\bpatient stories"},
     "status": {
-        "name": "Statü", "idea": "Kişinin olmak istediği hale seslenir.",
-        "ask": "Bu ürünü seçen kişi kendini nasıl görmek istiyor?", "risk": "Abartılırsa uzak ve pahalı görünür.",
+        "name": "Statü", "idea": "İnsanın olmak istediği haline oynuyor.",
+        "ask": "Bunu alan kendini nasıl hissedecek, onu bil.", "risk": "Abartırsan “bana göre değil” der.",
         "cues": r"\ben iyi|\bözel\b|\bseçkin|\bayrıcalık|\bpremium|\btarz|\bstil(?:in|i)?\b|\bhak et|\bprofesyonel|\btercih|\bsen seç"
                 r"|\bbir adım önde|\bfark yarat|\böne çık|\byakış(?:an|ır)|\bözenli"
                 r"|\bthe best\b|\bexclusive|\bstand out|\bstyle\b|\bdeserve|\bfor the ones who|\bin the photo|\bconfident"},
     "loss": {
-        "name": "Kayıp", "idea": "Bugünkü durumun gizli maliyetini gösterir.",
-        "ask": "Okuyan şu an neyi kaybediyor ve farkında mı?", "risk": "Sahte aciliyete kayarsa güveni aşındırır.",
+        "name": "Kayıp", "idea": "Kaçırma korkusuna oynuyor.",
+        "ask": "Gerçekten kaybettiği bir şeyi söylersen işe yarar.", "risk": "Her hafta “son 3 gün” yazarsan kimse inanmaz.",
         "cues": r"\bkaçır|\bkaybe[dt]|\bkayb[ıo]|\bkayıp|\bboşa\b|\bisraf|\bson (?:gün|fırsat|şans|\d+)|\bgeç (?:kal|olmadan)|\btükenmeden|\bbitmeden"
                 r"|\bgeri al\b|\bmaliyet|\bbırakma|\bsırası(?:nda)?\b|\bunut(?:ma|ul)"
                 r"|\bmiss(?:ing)? out|\blos(?:e|ing)\b|\bwaiting\b|\bcosts? you|\bwast(?:e|ing)|\blast chance|\bskipping|\bstopped doing"},
     "curiosity": {
-        "name": "Merak", "idea": "Cevabı tıklayınca öğrenilen dürüst bir soru sorar.",
-        "ask": "Sayfa bu sorunun cevabını gerçekten veriyor mu?", "risk": "Cevap zayıfsa tıklayan kandırılmış hisseder.",
+        "name": "Merak", "idea": "Merak ettirip tıklatıyor.",
+        "ask": "Cevabı sayfada hemen vermen lazım.", "risk": "Vermezsen tık tuzağı derler.",
         "cues": r"\?|\bneden\b|\bnasıl\b|\bniye\b|\bsırrı?\b|\bcevab|\bcevap|\bkeşfet|\bmerak|\bbiliyor mu|\baslında"
                 r"|\bwhy\b|\bhow\b|\bsecret|\bdiscover|\bfind out|\bwhat happens"},
 }
