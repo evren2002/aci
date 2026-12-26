@@ -12,45 +12,45 @@
     "body": "Un, su, tuz, ekşi maya. Mahalle fırınında pişer, sabah 7'ye kadar kapında olur.",
     "cta": "İçeriğe bak",
     "landing_headline": "Dört malzeme, bir mahalle fırını",
-    "why": "Paketli ekmekte içerik belirsiz. Kısa ve kontrol edilebilir bir liste, uzun bir övgüden daha inandırıcı.",
-    "risk": "Kitlen içerikle ilgilenmiyorsa bilgi kuru kalır.",
-    "test": "Malzeme listesini gösteren görselle fırıncıyı gösteren görseli karşılaştır."
+    "why": "Paketli ekmeğin arkasını okuyan biri dört malzemeyi görünce rahatlar.",
+    "risk": "İçindekilere bakmayan biriyse umursamaz.",
+    "test": "Malzemelerin fotoğrafı mı, fırıncının fotoğrafı mı?"
    },
    "belonging": {
     "headline": "Mahalle fırını hâlâ burada",
     "body": "Zincir marketten değil, sokağının fırınından. Ekmeğin her sabah tanıdık bir yerden gelsin.",
     "cta": "Fırınla tanış",
     "landing_headline": "Sokağının fırını, her sabah kapında",
-    "why": "Büyük şehirde yaşayan biri küçük aidiyetleri özler. Abonelik, mahalleyle kurulan bir bağa dönüşür.",
-    "risk": "Mahalle duygusu olmayan yeni sitelerde karşılık bulmayabilir.",
-    "test": "Semt adını kullanan başlıkla genel başlığı karşılaştır."
+    "why": "Mahalledeki fırını tanıyor olmak hoşuna gider insanın.",
+    "risk": "Yeni sitede oturuyorsa mahallesi yok ki.",
+    "test": "Semtin adını yazmak fark ettiriyor mu?"
    },
    "status": {
     "headline": "Sofranı sen seçersin",
     "body": "İyi ekmek tesadüf değil, tercih. Ekşi mayalı ekmeğin, daha gün başlamadan kapında.",
     "cta": "Aboneliği incele",
     "landing_headline": "İyi sofra iyi ekmekle başlar",
-    "why": "Ürün, özenli yaşayan biri olma isteğine bağlanır. İnsan ekmekten çok o hali satın alır.",
-    "risk": "Fazla süslenirse ürün pahalı ve uzak algılanır.",
-    "test": "Hazır sofra fotoğrafıyla tek ekmek fotoğrafını karşılaştır."
+    "why": "Sofrasına özenen biri kendini burada görür.",
+    "risk": "Fazla süslersen pahalı sanır, bakmaz bile.",
+    "test": "Hazır sofra mı, sade ekmek mi?"
    },
    "loss": {
     "headline": "Sabahın 15 dakikası kimin?",
     "body": "Ekmek sırası, park yeri, dönüş yolu. O süreyi geri al; ekmek 7'ye kadar kapında.",
     "cta": "Nasıl işliyor?",
     "landing_headline": "Sabahını fırın sırasında bırakma",
-    "why": "Zaten kaybedilen bir şeyi görünür kılar. Kayıp, aynı büyüklükteki kazançtan daha ağır hissedilir.",
-    "risk": "Sabah yürüyüşünü seven kitlede ters teper.",
-    "test": "Zaman kaybı mesajıyla yorgunluk mesajını karşılaştır."
+    "why": "Ekmek sırasında geçen 15 dakikayı herkes bilir.",
+    "risk": "Sabah fırına yürümeyi seven var, ona işlemez.",
+    "test": "“Zaman kaybı” mı, “sabah sabah uğraşma” mı?"
    },
    "curiosity": {
     "headline": "Ekmek neden iki gün dayanmaz?",
     "body": "Cevap mayada. Ekşi mayanın farkını oku, ilk haftayı %20 indirimle dene.",
     "cta": "Cevabı oku",
     "landing_headline": "Ekmeğin neden çabuk bayatlıyor?",
-    "why": "Herkesin yaşadığı ama açıklamasını bilmediği bir durum. Zihin yarım kalan soruyu kapatmak ister.",
-    "risk": "Sayfa soruyu gerçekten cevaplamazsa güven kaybedersin.",
-    "test": "Soru başlığıyla cevabı doğrudan veren başlığı karşılaştır."
+    "why": "Herkesin ekmeği bayatlıyor ama nedenini kimse bilmiyor.",
+    "risk": "Sayfada cevabı bulamazsa kızar.",
+    "test": "Soruyu mu yazalım, cevabı baştan mı verelim?"
    }
   }
  },
@@ -67,45 +67,45 @@
     "body": "7 gün ücretsiz deneme, kart bilgisi yok. İlk dersin içeriğini kaydolmadan da görebilirsin.",
     "cta": "İlk dersi gör",
     "landing_headline": "Dersin içeriğini kaydolmadan gör",
-    "why": "Bu kitle daha önce yarım bıraktığı kurslardan temkinli. Riski kaldırmak, 'etkili yöntem' demekten daha inandırıcı.",
-    "risk": "Deneme bitince ne olacağı açık yazılmazsa güven tersine döner.",
-    "test": "Kart istenmediğini başlıkta söylemekle metinde söylemeyi karşılaştır."
+    "why": "Kursa para verip bırakmış olan çok. Önce denemek isterler.",
+    "risk": "Deneme bitince ne olacağını yazmazsan şüphelenir.",
+    "test": "Kart istemediğini başlığa mı koymalı, metne mi?"
    },
    "belonging": {
     "headline": "Anlayıp konuşamayan tek sen değilsin",
     "body": "Toplantıda cümleyi kafasında kurup susanlar için. Senin gibi çalışanlarla aynı diyalogları çalış.",
     "cta": "Aramıza katıl",
     "landing_headline": "Toplantıda susanların konuşma pratiği",
-    "why": "Çekingenlik kişisel bir eksik gibi yaşanır. Ortak bir durum olarak anlatmak utancı azaltır.",
-    "risk": "Kitle kendini 'yetersiz' diye etiketlenmiş hissedebilir.",
-    "test": "Toplantı sahnesini iş görüşmesi sahnesiyle karşılaştır."
+    "why": "Konuşamayan bunu bir tek kendisi yaşıyor sanıyor.",
+    "risk": "“Bana yetersiz mi dedi?” diye alınan da çıkar.",
+    "test": "Toplantı sahnesi mi, iş görüşmesi sahnesi mi?"
    },
    "status": {
     "headline": "Toplantıda sözü sen al",
     "body": "Söyleyecek fikrin var. Günde 10 dakika pratikle onu profesyonel bir İngilizceyle anlat.",
     "cta": "Pratiğe başla",
     "landing_headline": "Fikrini toplantıda kendin anlat",
-    "why": "Ürün dil bilgisine değil, toplantıda söz alan kişi olma isteğine bağlanır.",
-    "risk": "Terfi ya da maaş ima ederse tutulamayacak bir söz olur.",
-    "test": "'Söz al' mesajını 'akıcı konuş' mesajıyla karşılaştır."
+    "why": "Kimse İngilizce öğrenmek istemiyor, toplantıda konuşmak istiyor.",
+    "risk": "Terfi vaat edersen tutamazsın.",
+    "test": "“Söz al” mı, “akıcı konuş” mu?"
    },
    "loss": {
     "headline": "İyi fikrin toplantıda kaybolmasın",
     "body": "Söylemediğin fikir not defterinde kalıyor. Günde 10 dakika konuşma pratiğiyle onu masaya koy.",
     "cta": "10 dakika ayır",
     "landing_headline": "Söylenmeyen fikirler toplantıda kaybolur",
-    "why": "Kaybı okuyanın bildiği somut bir ana bağlar; soyut bir 'geride kalma' korkusu kurmaz.",
-    "risk": "Suçlayıcı okunursa kitle kapanır.",
-    "test": "Kaybolan fikir mesajını kaçan zaman mesajıyla karşılaştır."
+    "why": "Aklına gelen şeyi söyleyememek herkesin başına gelmiştir.",
+    "risk": "Suçlar gibi olursa kapatır.",
+    "test": "Söylenmeyen fikir mi, boşa giden zaman mı?"
    },
    "curiosity": {
     "headline": "Neden anlıyor ama konuşamıyorsun?",
     "body": "Anlamak ve konuşmak ayrı beceriler. Aradaki farkı oku, ilk konuşma dersini ücretsiz dene.",
     "cta": "Cevabı oku",
     "landing_headline": "Anlamak ile konuşmak neden ayrı beceriler?",
-    "why": "Kitlenin kendine zaten sorduğu soru. Başlık onların cümlesiyle açılır.",
-    "risk": "Sayfa doğrudan satışa geçerse soru tuzak gibi görünür.",
-    "test": "Soru başlığını aynı bilgiyi düz cümleyle veren başlıkla karşılaştır."
+    "why": "Bunu zaten kendi kendine soruyor.",
+    "risk": "Tıklayınca direkt satışa geçersen kaçar.",
+    "test": "Soru mu daha iyi, düz cümle mi?"
    }
   }
  },
@@ -122,45 +122,45 @@
     "body": "Listeni yükle, aktarılan her satırı onaylamadan önce gör. Verini istediğin gün geri indir.",
     "cta": "Adımları gör",
     "landing_headline": "Listeni üç adımda, kontrol ederek taşı",
-    "why": "B2B'de asıl korku geçiş sırasında veri kaybetmek. Süreci göstermek bu soruyu baştan cevaplar.",
-    "risk": "Karışık listelerde aktarım sorun çıkarırsa söz boşa düşer.",
-    "test": "Aktarım ekranı görselini ürün panosu görseliyle karşılaştır."
+    "why": "Bir sistemden ötekine geçerken en çok listenin gitmesinden korkulur.",
+    "risk": "Listesi karmakarışıksa ve aktarım patlarsa bir daha açmaz.",
+    "test": "Aktarım ekranını mı göstermeli, ana ekranı mı?"
    },
    "belonging": {
     "headline": "Küçük mağazanın dilinden anlar",
     "body": "Depo müdürün yok, kasada da sen varsın. Senin gibi mağaza sahipleri için sade bir stok takibi.",
     "cta": "Mağazana uyarla",
     "landing_headline": "Kasada da depoda da olan mağaza sahipleri için",
-    "why": "Yazılımların çoğu büyük ekiplere konuşur. Günlük hali doğru tarif etmek 'bu benim için' dedirtir.",
-    "risk": "Büyümek isteyen mağaza 'küçük' kelimesinden hoşlanmayabilir.",
-    "test": "'Küçük mağaza' ifadesini 'tek kişilik ekip' ifadesiyle karşılaştır."
+    "why": "Bu programlar hep büyük şirketlere göre yazılıyor. Kasada tek başına duran biri bunu okuyunca “ha, bana göre” der.",
+    "risk": "Büyümek isteyen dükkân “küçük” lafını sevmez.",
+    "test": "“Küçük mağaza” mı, “tek başına çalışan” mı?"
    },
    "status": {
     "headline": "Mağazanı rakamlarla yönet",
     "body": "Ne satıyor, ne bekliyor, neyi sipariş etmeli? Profesyonel bir stok düzeni telefonunda.",
     "cta": "Panoyu incele",
     "landing_headline": "Mağazanı tahminle değil rakamla yönet",
-    "why": "Esnaf değil işletmeci gibi hissetmek isteyen sahibine konuşur.",
-    "risk": "Rakamla arası iyi olmayan kitleye iş yükü gibi gelir.",
-    "test": "Pano görselini mağaza sahibinin portresiyle karşılaştır."
+    "why": "Dükkânı kafadan değil hesapla yönettiğini hissetmek ister.",
+    "risk": "Rakam sevmeyene iş çıkarıyormuşsun gibi gelir.",
+    "test": "Ekran görüntüsü mü, dükkân sahibinin fotoğrafı mı?"
    },
    "loss": {
     "headline": "Rafta olmayan ürün satılmaz",
     "body": "Müşteri sordu, ürün bitmişti. Azalan stoğu önceden gör, o satışı kaçırma.",
     "cta": "Uyarıları gör",
     "landing_headline": "Biten ürünü müşteriden önce sen fark et",
-    "why": "Kayıp soyut değil: her mağaza sahibinin son hafta yaşadığı bir an.",
-    "risk": "Kaçan satışa uydurma bir tutar yazarsan inandırıcılığı biter.",
-    "test": "Kaçan satış mesajını fazla stok mesajıyla karşılaştır."
+    "why": "“Kalmadı abla” demek her esnafın canını sıkar.",
+    "risk": "Kaçan satışa kafadan rakam yazarsan inanmaz.",
+    "test": "Biten ürün mü, elde kalan ürün mü?"
    },
    "curiosity": {
     "headline": "Depoda en uzun ne bekliyor?",
     "body": "Çoğu mağaza çok satanı bilir, bekleyeni bilmez. Kendi listende nasıl bulacağını oku.",
     "cta": "Nasıl bulunur?",
     "landing_headline": "Depoda bekleyen ürünü nasıl bulursun?",
-    "why": "Okuyanı kendi deposu hakkında düşündürür. Cevap işine hemen yarar.",
-    "risk": "Cevap yalnızca programı satın alınca çıkıyorsa kandırılmış hisseder.",
-    "test": "Bekleyen ürün sorusunu en çok satan ürün sorusuyla karşılaştır."
+    "why": "Okur okumaz kendi deposunu düşünmeye başlar.",
+    "risk": "Cevabı görmek için satın alması gerekiyorsa sinirlenir.",
+    "test": "“En çok ne bekliyor?” mu, “en çok ne satıyor?” mu?"
    }
   }
  },
@@ -177,45 +177,45 @@
     "body": "Fermuar, askı, toka: hepsi ayrı satılır, evde takılır. Beğenmezsen 14 gün içinde iade.",
     "cta": "Parçaları gör",
     "landing_headline": "Hangi parça nasıl değişir, burada",
-    "why": "'Dayanıklı' herkesin söylediği bir kelime. Yedek parça listesi aynı şeyi kanıtla söyler.",
-    "risk": "Parçalar stokta yoksa bütün vaat çöker.",
-    "test": "Parça görselini kullanım görseliyle karşılaştır."
+    "why": "“Dayanıklı” lafını herkes ediyor. Yedek parça satan az.",
+    "risk": "Parça stokta yoksa rezil olursun.",
+    "test": "Parçaları mı göstermeli, çantayı mı?"
    },
    "belonging": {
     "headline": "Atmayıp tamir edenlere",
     "body": "Bozulanı onarmayı sevenler birlikte daha az atıyor. Çantanın parçasını değiştir, yoluna devam et.",
     "cta": "Tamir rehberine bak",
     "landing_headline": "Atmak yerine tamir edenlerin çantası",
-    "why": "Tamir etmek bir değerdir. Metin, bu değeri paylaşan kişiyi adıyla çağırır.",
-    "risk": "Çevre dersi verir gibi okunursa iter.",
-    "test": "'Tamir edenler' kimliğini 'az eşyayla yaşayanlar' kimliğiyle karşılaştır."
+    "why": "Bozulanı tamir etmeyi seven insan bunu duyunca kendini bulur.",
+    "risk": "Çevre dersi verir gibi olursa itici.",
+    "test": "“Tamir edenler” mi, “az eşyayla yaşayanlar” mı?"
    },
    "status": {
     "headline": "Yıllandıkça sana yakışan çanta",
     "body": "Sezonluk değil, kendi tarzın olan bir çanta. Parçası yenilenir, izi kalır.",
     "cta": "Modeli incele",
     "landing_headline": "Sezona göre değil, sana göre bir çanta",
-    "why": "Yeni almak yerine iyi bir şeyi uzun kullanmak da bir statü işaretidir.",
-    "risk": "Fazla ağır konuşursa ürün erişilmez görünür.",
-    "test": "Eskimiş çanta fotoğrafını yeni çanta fotoğrafıyla karşılaştır."
+    "why": "Eskidikçe güzelleşen şeyleri seven bir kitle var.",
+    "risk": "Çok havalı yazarsan pahalı sanır.",
+    "test": "Yıpranmış çanta fotoğrafı mı, sıfır çanta mı?"
    },
    "loss": {
     "headline": "Fermuar bozuldu, çanta çöp mü?",
     "body": "Tek parça yüzünden bütün çanta boşa gidiyor. Bunda yalnızca fermuarı değiştirirsin.",
     "cta": "Nasıl değişir?",
     "landing_headline": "Bozulan fermuarı değiştir, çantayı atma",
-    "why": "Kayıp tanıdık: sağlam bir çantayı küçük bir parça yüzünden atmak.",
-    "risk": "Kitlenin çantası hiç bozulmadıysa mesaj boşta kalır.",
-    "test": "Fermuar örneğini askı örneğiyle karşılaştır."
+    "why": "Fermuarı bozuldu diye çanta atmayan var mı?",
+    "risk": "Çantası hiç bozulmadıysa umurunda olmaz.",
+    "test": "Fermuar mı, askı mı?"
    },
    "curiosity": {
     "headline": "Çantada ilk ne bozulur?",
     "body": "Cevap kumaş olmayabilir. Çantanı almadan önce bakman gereken üç yeri oku.",
     "cta": "Üç yeri oku",
     "landing_headline": "Çanta almadan önce bakılacak üç yer",
-    "why": "Satın almadan önce işe yarayan bir bilgi verir; marka, konuyu bilen taraf olur.",
-    "risk": "Kaynağı olmayan kesin bir istatistik eklersen dürüstlüğü bozulur.",
-    "test": "Soru başlığını 'üç yer' liste başlığıyla karşılaştır."
+    "why": "Alışverişe çıkmadan önce işine yarayacak bir şey öğreniyor.",
+    "risk": "Kaynağı olmayan bir istatistik yazma, biri mutlaka sorar.",
+    "test": "Soru mu, “bakman gereken 3 yer” mi?"
    }
   }
  },
@@ -232,45 +232,45 @@
     "body": "Muayene, planlama, işlem, iyileşme, bakım. Her aşamada ne olduğunu sade bir dille oku.",
     "cta": "Rehberi oku",
     "landing_headline": "İmplantın adımları ve her aşamada ne olduğu",
-    "why": "Bilinmeyen süreç ertelemeye yol açar. Sıralı bilgi, övgüye ihtiyaç duymadan güven verir.",
-    "risk": "Rehber bir kuruma yönlendirirse bilgilendirme olmaktan çıkar.",
-    "test": "Aşama listesini kısa bir çizimle karşılaştır."
+    "why": "Ne olacağını bilmeyen erteler. Sırayla anlatmak yetiyor.",
+    "risk": "Araya klinik adı sıkıştırırsan bilgilendirme olmaktan çıkar.",
+    "test": "Madde madde mi, çizimle mi?"
    },
    "belonging": {
     "headline": "Bu soruları herkes soruyor",
     "body": "İmplant kaç aşamada yapılır, bakımı zor mu? Sık sorulan soruları ailenle birlikte oku.",
     "cta": "Sorulara bak",
     "landing_headline": "İmplant hakkında herkesin sorduğu sorular",
-    "why": "Soru sormaktan çekinen kişiye yalnız olmadığını gösterir. Hasta yorumu kullanmaz.",
-    "risk": "'Herkes yaptırıyor' anlamına kayarsa özendirme olur.",
-    "test": "'Herkes soruyor' ile 'ilk kez duyanlar için' başlığını karşılaştır."
+    "why": "Sormaya çekindiği şeyi başkalarının da sorduğunu görüyor.",
+    "risk": "“Herkes yaptırıyor”a dönerse özendirmeye girer.",
+    "test": "“Herkes soruyor” mu, “ilk kez duyanlar için” mi?"
    },
    "status": {
     "headline": "Hekimine hazırlıklı git",
     "body": "Doğru soruyu soran, kararını kendi verir. Muayene öncesi soru listeni profesyonel bir düzende hazırla.",
     "cta": "Listeyi gör",
     "landing_headline": "Muayeneye hazırlıklı gidenin soru listesi",
-    "why": "Statü görünüşten değil, kendi kararını veren kişi olmaktan gelir.",
-    "risk": "Gülüş ve güzellik vaadine kayarsa sorunlu olur.",
-    "test": "'Hazırlıklı git' ile 'doğru soruyu sor' başlığını karşılaştır."
+    "why": "Doktorun karşısına hazırlıklı oturmak iyi hissettirir.",
+    "risk": "Lafı güzel gülüşe getirme, orası sıkıntılı.",
+    "test": "“Hazırlıklı git” mi, “doğru soruyu sor” mu?"
    },
    "loss": {
     "headline": "Sormayı unuttuğun soru kalmasın",
     "body": "Muayenede akla gelmeyen soru eve dönünce gelir. Listeyi önceden oku, unutma.",
     "cta": "Soruları oku",
     "landing_headline": "Muayenede unutulan sorular",
-    "why": "Kaybı sağlık korkusuna değil, boşa giden bir görüşmeye bağlar.",
-    "risk": "Hastalık ilerler gibi bir uyarı eklenirse kaygı diline kayar.",
-    "test": "Unutulan soru mesajını zaman kazanma mesajıyla karşılaştır."
+    "why": "Muayeneden çıkınca “bunu niye sormadım” demeyen yoktur.",
+    "risk": "“Geç kalırsan kötüleşir” gibi bir şey yazma, korkutmak yönetmelikte de sıkıntılı.",
+    "test": "Unutulan soru mu, boşa giden randevu mu?"
    },
    "curiosity": {
     "headline": "İmplant neden aşamalı yapılır?",
     "body": "Cevap kemiğin iyileşmesinde. Aşamaların arasında ne olduğunu rehberde oku.",
     "cta": "Cevabı oku",
     "landing_headline": "İmplant neden tek seferde bitmeyebilir?",
-    "why": "Kitlenin gerçek sorusu. Cevap, beklentiyi doğru yere çeker.",
-    "risk": "Kesin süre verirsen kişiden kişiye değişen bir konuda söz vermiş olursun.",
-    "test": "'Neden' sorusunu 'nasıl' sorusuyla karşılaştır."
+    "why": "İnsanların gerçekten merak ettiği soru bu.",
+    "risk": "Kesin süre verme, herkeste değişiyor.",
+    "test": "“Neden” mi, “nasıl” mı?"
    }
   }
  },
@@ -287,45 +287,45 @@
     "body": "Get a written treatment plan after an online assessment. Know each step before you book a flight.",
     "cta": "See how it works",
     "landing_headline": "Your treatment plan, in writing, before you travel",
-    "why": "Yurt dışında tedavide asıl engel belirsizlik. Yazılı plan, 'bize güvenin' demekten daha güçlü bir kanıt.",
-    "risk": "Plan sonradan değişirse kurulan güven tersine döner.",
-    "test": "Örnek plan görselini ekip fotoğrafıyla karşılaştır."
+    "why": "Yurt dışında tedavi olacak kişi en çok neyle karşılaşacağını bilmemekten korkuyor.",
+    "risk": "Plan sonra değişirse güven biter.",
+    "test": "Örnek plan mı göstermeli, ekibi mi?"
    },
    "belonging": {
     "headline": "Others put it off too",
     "body": "Postponing dental treatment is common. Read patient stories from people who travelled for theirs.",
     "cta": "Read their stories",
     "landing_headline": "You are not the only one who waited",
-    "why": "Erteleyen kişi utanır. Yalnız olmadığını görmek ilk adımı kolaylaştırır.",
-    "risk": "Belgeli izni olmayan hasta hikâyesi kullanılamaz.",
-    "test": "Hikâye başlığıyla 'erteleme normal' mesajını karşılaştır."
+    "why": "Yıllarca erteleyen utanıyor. Yalnız olmadığını görünce rahatlıyor.",
+    "risk": "Hastadan yazılı izin yoksa hikâyesini kullanamazsın.",
+    "test": "Hasta hikâyesi mi, “ertelemek normal” demek mi?"
    },
    "status": {
     "headline": "Smile in the photo this time",
     "body": "For the ones who always stand at the edge of the picture. Find out which options fit you.",
     "cta": "Explore options",
     "landing_headline": "Back in the middle of the photo",
-    "why": "Dişten değil, kişinin geri dönmek istediği halinden konuşur.",
-    "risk": "Görünüş baskısı gibi okunursa kitleyi kırar.",
-    "test": "Aile fotoğrafı sahnesini iş toplantısı sahnesiyle karşılaştır."
+    "why": "Dişten bahsetmiyor, fotoğrafta kenarda durmaktan bahsediyor.",
+    "risk": "Dış görünüşüne laf ediyormuşsun gibi olursa kırılır.",
+    "test": "Aile fotoğrafı mı, iş toplantısı mı?"
    },
    "loss": {
     "headline": "What does waiting cost you?",
     "body": "Chewing on one side, skipping foods, planning around it. New patients get 20% off this winter.",
     "cta": "Check your options",
     "landing_headline": "The small things you stopped doing",
-    "why": "Alışılmış küçük kayıpları görünür yapar; sağlık korkusuna başvurmaz.",
-    "risk": "Tıbbi sonuç ima ederse kaygı diline kayar.",
-    "test": "Günlük hayat örneklerini indirim mesajıyla karşılaştır."
+    "why": "Tek tarafla çiğnemeye alışmış olan bunu okuyunca fark ediyor.",
+    "risk": "Sağlığıyla korkutmaya başlama.",
+    "test": "Günlük hayattan örnek mi, indirim mi?"
    },
    "curiosity": {
     "headline": "Why do implants take months?",
     "body": "It is mostly healing time, not chair time. See what happens between the two visits.",
     "cta": "See the timeline",
     "landing_headline": "What happens between visit one and visit two",
-    "why": "Kitlenin gerçekten sorduğu soru. Cevap, seyahat planını da kafada netleştirir.",
-    "risk": "Süre kişiye göre değişir; kesin takvim verme.",
-    "test": "Soru başlığını zaman çizelgesi görseliyle karşılaştır."
+    "why": "Herkes bunu soruyor. Cevap uçak biletini planlamasına da yarıyor.",
+    "risk": "Net tarih verme, kişiye göre değişiyor.",
+    "test": "Soru mu, zaman çizelgesi mi?"
    }
   }
  }

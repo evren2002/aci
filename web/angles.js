@@ -10,7 +10,7 @@ const changed = () => listeners.forEach(fn => fn(current));
 
 function show(set) {
   current = set;
-  $("tag").textContent = set.sample ? "Kurgusal örnek" : "Yapay zekâ üretti";
+  $("tag").textContent = set.sample ? "Hayali ürün" : "Yapay zekâ yazdı";
   $("b-product").textContent = set.product;
   $("b-audience").textContent = set.audience;
   draw();
@@ -21,7 +21,7 @@ function show(set) {
 function draw() {
   const cell = (label, cls, ...content) => el("div", { role: "cell", class: cls, "data-label": label }, ...content);
   const head = el("div", { role: "row", class: "row headrow" },
-    ...["Açı", "Reklam", "Neden işleyebilir", "Nerede ters teper", "Nasıl test edilir"].map(t => el("div", { role: "columnheader" }, t)));
+    ...["Açı", "Reklam", "Neden tutabilir", "Ne zaman tutmaz", "Neyi denemeli"].map(t => el("div", { role: "columnheader" }, t)));
   $("table").replaceChildren(head, ...Object.entries(current.angles).map(([key, a]) => {
     const name = config.angles[key].name;
     const edit = el("button", { type: "button", class: "small", "aria-label": `${name} metnini düzenle` }, "Düzenle");
@@ -30,7 +30,7 @@ function draw() {
       el("div", { role: "rowheader", class: "name" }, name),
       cell("Reklam", "copy", el("b", {}, a.headline), el("p", {}, a.body), el("p", { class: "cta" }, a.cta),
         el("p", { class: "fine" }, "Sayfa: " + a.landing_headline), el("p", { class: "state", id: "state-" + key }), edit),
-      cell("Neden işleyebilir", "", a.why), cell("Nerede ters teper", "", a.risk), cell("Nasıl test edilir", "", a.test));
+      cell("Neden tutabilir", "", a.why), cell("Ne zaman tutmaz", "", a.risk), cell("Neyi denemeli", "", a.test));
   }));
 }
 
@@ -43,7 +43,7 @@ async function check() {
     try {
       const { flags } = await post("/aci/api/analyze", { ...fields, market: set.market });
       level = flags.some(f => f.level === "block") ? "bad" : flags.length ? "warn" : "ok";
-      text = flags.length ? flags.map(f => f.title + (f.level === "block" ? ": bu haliyle yayınlama" : ": dikkat")).join(", ") : "Kontrol: sorunlu ifade bulunmadı";
+      text = flags.length ? flags.map(f => f.title + (f.level === "block" ? ": böyle yayınlama" : ": dikkat")).join(", ") : "Sıkıntı yok";
     } catch { /* metin yukarıda hazır */ }
     if (mine !== round) return;
     $("state-" + key).textContent = text;
@@ -54,9 +54,9 @@ const later = debounce(check);
 
 function openInEditor(key) {
   const set = current, name = config.angles[key].name;
-  const source = set.sample ? "kurgusal örnek" : "yapay zekâ üretti";
+  const source = set.sample ? "hayali ürün" : "yapay zekâ yazdı";
   load({ ...set.angles[key], brand: set.brand, market: set.market },
-    `${name} açısı, ${source}. Değişikliklerin beş açı tablosuna da işlenir.`,
+    `${name}, ${source}. Burada değiştirdiğin tabloda da değişir.`,
     fields => { Object.assign(set.angles[key], fields); if (set === current) { draw(); later(); changed(); } });
   $("dene").scrollIntoView();
   $("headline").focus({ preventScroll: true });
@@ -91,7 +91,7 @@ async function generate(e) {
   try {
     const { angles } = await post("/aci/api/generate", input, { "X-Demo-Code": encodeURIComponent($("code").value) });
     show({ ...input, angles, brand: "", sample: false });
-    status("Hazır. Metinleri düzenleyebilirsin.");
+    status("Hazır, istediğin gibi değiştir.");
   } catch (err) { status(err.message); }
   clearInterval(timer); $("go").disabled = false;
 }

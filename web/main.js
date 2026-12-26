@@ -4,7 +4,7 @@ import * as editor from "./editor.js";
 import * as angles from "./angles.js";
 import * as planner from "./planner.js";
 
-const FICTION = "Kurgusal örnek. Üstüne yazabilirsin.";
+const FICTION = "Hayali bir reklam, üstüne yazabilirsin.";
 
 async function boot() {
   const [config, samples] = await Promise.all(["/aci/api/config", "/aci/static/samples.json"].map(async url => {

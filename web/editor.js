@@ -33,7 +33,7 @@ async function analyze() {
     $("error").textContent = "";
     paintResult(fields, result);
   } catch {
-    if (mine === round) $("error").textContent = "Kontrol çalışmadı. Bağlantını kontrol edip bir harf değiştir ya da sayfayı yenile.";
+    if (mine === round) $("error").textContent = "Kontrol edemedim. Sayfayı yenileyip tekrar dener misin?";
   }
 }
 
@@ -90,15 +90,15 @@ function paintReading({ scores, lead, hits }) {
   const names = lead.map(k => config.angles[k].name);
   drawFan(scores, lead);
   if (!lead.length) {
-    $("lead").textContent = "Belirgin bir açı yok";
-    $("leadnote").textContent = "Listedeki ipuçlarından hiçbiri geçmiyor. Bu, metnin kötü olduğu anlamına gelmez.";
+    $("lead").textContent = "Bir duyguya yaslanmıyor";
+    $("leadnote").textContent = "Bildiğim kelimelerden hiçbiri geçmiyor. Metnin kötü olduğu anlamına gelmez tabii.";
   } else if (lead.length === 1) {
     const a = config.angles[lead[0]];
     $("lead").textContent = `En çok ${names[0]}`;
-    $("leadnote").textContent = `${a.idea} Kendine sor: ${a.ask} Risk: ${a.risk}`;
+    $("leadnote").textContent = `${a.idea} ${a.ask} ${a.risk}`;
   } else {
     $("lead").textContent = names.join(" ve ") + " başa baş";
-    $("leadnote").textContent = "Metin tek bir şey söylemiyor. Birini öne al, ötekini ayrı bir varyantta dene.";
+    $("leadnote").textContent = "İkisini birden yapmaya çalışıyor. Birini seç, ötekini ayrı bir reklamda dene.";
   }
   const keys = Object.keys(scores).filter(k => scores[k]).sort((a, b) => scores[b] - scores[a]);
   $("cues").replaceChildren(...keys.map(k => {
@@ -113,14 +113,14 @@ function finding(level, title, words, message) {
 }
 
 function paintFindings(fields, flags, landing) {
-  const out = flags.map(f => finding(f.level, f.title + (f.level === "block" ? ": bu haliyle yayınlama" : ": dikkat"),
+  const out = flags.map(f => finding(f.level, f.title + (f.level === "block" ? ": böyle yayınlama" : ": dikkat"),
     [...new Set(f.hits.map(h => h.text))], f.message));
   const any = FIELDS.some(f => fields[f].trim());
-  if (!flags.length) out.push(finding(any ? "ok" : "none", any ? "Listede sorunlu ifade bulunmadı" : "Henüz metin yok", [],
-    any ? "Bu, metnin sorunsuz olduğunu garanti etmez. Yalnızca bilinen kalıplar tarandı." : "Yukarıya bir metin yaz ya da örnek seç."));
+  if (!flags.length) out.push(finding(any ? "ok" : "none", any ? "Gözüme bir şey çarpmadı" : "Daha bir şey yazmadın", [],
+    any ? "Ama sadece bildiğim kelimelere bakıyorum, sen yine de bir oku." : "Yukarıya yaz ya da örneklerden birini seç."));
   if (landing) out.push(landing.shared.length
-    ? finding("ok", "Reklam ve sayfa aynı sözü sürdürüyor", [], `Ortak kelimeler: ${landing.shared.join(", ")}.`)
-    : finding("warn", "Reklam ve sayfa farklı konuşuyor: dikkat", [], "Sayfa başlığında reklamdan tek kelime yok. Tıklayan, aradığı sözü bulamayabilir. Eş anlamlı kullandıysan bunu göz ardı et."));
+    ? finding("ok", "Reklam ile sayfa uyumlu", [], `İkisinde de geçiyor: ${landing.shared.join(", ")}.`)
+    : finding("warn", "Reklam ile sayfa birbirini tutmuyor", [], "Reklama tıklayan bambaşka bir başlıkla karşılaşıyor, yanlış yere geldim sanabilir."));
   $("findings").replaceChildren(...out);
 }
 
