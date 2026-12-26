@@ -20,7 +20,7 @@ WEB = Path(__file__).parent / "web"
 HOURLY_LIMIT = 10  # IP başına. Sunucu belleğinde tutulur; asıl bütçe sınırı Console'daki harcama limitidir.
 _hits: dict = {}
 
-app = FastAPI(title="Açı", docs_url=None, redoc_url=None, openapi_url=None)
+site = FastAPI(title="Açı", docs_url=None, redoc_url=None, openapi_url=None)
 
 Market = Literal["general", "health_tr", "health_abroad"]
 
@@ -59,15 +59,6 @@ class ResultIn(BaseModel):
     conversions_b: int = Field(ge=0, le=10**9)
 
 
-@app.middleware("http")
-async def only_own_files(request: Request, call_next):
-    """Tarayıcı yalnızca bu sitenin dosyalarını çalıştırsın: dış betik, izleyici ve yazı tipi yok."""
-    response = await call_next(request)
-    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"
-    response.headers["X-Content-Type-Options"] = "nosniff"
-    return response
-
-
 def ai_enabled() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
@@ -80,24 +71,24 @@ def limit(ip: str) -> None:
     _hits[ip] = recent + [now]
 
 
-@app.get("/api/config")
+@site.get("/api/config")
 def config():
     return {"ai": ai_enabled(), "code_required": bool(os.environ.get("DEMO_CODE")), "notices": rules.NOTICES,
             "platforms": analyze.PLATFORMS,
             "angles": {k: {f: a[f] for f in ("name", "idea", "ask", "risk")} for k, a in analyze.ANGLES.items()}}
 
 
-@app.post("/api/check")
+@site.post("/api/check")
 def check(body: CheckIn):
     return {"flags": rules.check(body.text, body.market)}
 
 
-@app.post("/api/analyze")
+@site.post("/api/analyze")
 def analyze_copy(body: AnalyzeIn):
     return analyze.analyze(body.model_dump(exclude={"market"}), body.market)
 
 
-@app.post("/api/ab/plan")
+@site.post("/api/ab/plan")
 def ab_plan(body: PlanIn):
     try:
         return abtest.plan(body.baseline, body.lift, body.daily, body.variants)
@@ -105,7 +96,7 @@ def ab_plan(body: PlanIn):
         raise HTTPException(400, str(e)) from e
 
 
-@app.post("/api/ab/result")
+@site.post("/api/ab/result")
 def ab_result(body: ResultIn):
     try:
         return abtest.result(body.visitors_a, body.conversions_a, body.visitors_b, body.conversions_b)
@@ -113,7 +104,7 @@ def ab_result(body: ResultIn):
         raise HTTPException(400, str(e)) from e
 
 
-@app.post("/api/generate")
+@site.post("/api/generate")
 def generate(body: GenerateIn, request: Request, x_demo_code: str = Header(default="")):
     if not ai_enabled():
         raise HTTPException(503, "Canlı üretim kapalı. Örnek sonuçlara bakabilirsin.")
@@ -129,9 +120,27 @@ def generate(body: GenerateIn, request: Request, x_demo_code: str = Header(defau
         raise HTTPException(502, str(e)) from e
 
 
-@app.get("/")
+@site.get("/")
 def home():
     return FileResponse(WEB / "index.html")
 
 
-app.mount("/static", StaticFiles(directory=WEB), name="static")
+site.mount("/static", StaticFiles(directory=WEB), name="static")
+
+# Site hem kendi adresinde (/) hem evrendu.vercel.app/aci altında açılır.
+# Sayfadaki bağlantılar hep /aci/ ile başlar; iki adreste de aynı dosyaya gider.
+app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
+
+
+@app.middleware("http")
+async def only_own_files(request: Request, call_next):
+    """Tarayıcı yalnızca bu sitenin dosyalarını çalıştırsın: dış betik, izleyici ve yazı tipi yok."""
+    response = await call_next(request)
+    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
+
+
+app.add_api_route("/aci", home, include_in_schema=False)
+app.mount("/aci", site)
+app.mount("/", site)
