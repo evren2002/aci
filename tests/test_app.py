@@ -116,3 +116,10 @@ def test_sdk_accepts_request():
         transport=httpx2.MockTransport(handler)))
     assert len(generator.generate("ürün", "kitle", "general", "tr", client=c)) == 5
     assert seen["fallbacks"] == "default" and "server-side-fallback" in seen["beta"]
+
+
+@pytest.mark.parametrize("path", ["/", "/aci", "/aci/", "/aci/static/main.js", "/aci/api/config", "/api/config"])
+def test_opens_at_both_addresses(path):
+    response = TestClient(web.app).get(path)
+    assert response.status_code == 200
+    assert "Content-Security-Policy" in response.headers
