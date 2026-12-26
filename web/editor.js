@@ -28,7 +28,7 @@ const later = debounce(analyze);
 async function analyze() {
   const mine = ++round, fields = read(), market = $("market").value;
   try {
-    const result = await post("/api/analyze", { ...fields, market });
+    const result = await post("/aci/api/analyze", { ...fields, market });
     if (mine !== round) return; // yalnızca son metnin cevabı yazılır
     $("error").textContent = "";
     paintResult(fields, result);

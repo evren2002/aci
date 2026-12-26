@@ -7,7 +7,7 @@ import * as planner from "./planner.js";
 const FICTION = "Kurgusal örnek. Üstüne yazabilirsin.";
 
 async function boot() {
-  const [config, samples] = await Promise.all(["/api/config", "/static/samples.json"].map(async url => {
+  const [config, samples] = await Promise.all(["/aci/api/config", "/aci/static/samples.json"].map(async url => {
     const r = await fetch(url);
     if (!r.ok) throw new Error(url);
     return r.json();

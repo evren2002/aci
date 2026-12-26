@@ -25,7 +25,7 @@ async function ask(form, out, url, body, draw) {
 
 const value = id => Number($(id).value);
 
-const plan = () => ask("plan", "planout", "/api/ab/plan",
+const plan = () => ask("plan", "planout", "/aci/api/ab/plan",
   () => ({ baseline: value("baseline") / 100, lift: value("lift") / 100, daily: value("daily"), variants: value("variants") }),
   p => [
     el("p", { class: "answer" }, el("b", {}, number(p.days) + " gün"), ` sürer. Varyant başına ${number(p.per_variant)}, toplam ${number(p.total)} ziyaretçi gerekir.`),
@@ -48,7 +48,7 @@ const VERDICTS = {
   too_little: ["Veri çok az", "Her varyantta en az 10 dönüşen ve 10 dönüşmeyen ziyaretçi olmadan bu hesap güvenilir değil."],
 };
 
-const result = () => ask("result", "resultout", "/api/ab/result",
+const result = () => ask("result", "resultout", "/aci/api/ab/result",
   () => ({ visitors_a: value("va"), conversions_a: value("ca"), visitors_b: value("vb"), conversions_b: value("cb") }),
   r => {
     const [title, text] = VERDICTS[r.verdict], points = n => (n > 0 ? "+" : n < 0 ? "-" : "") + number(Math.abs(n) * 100, 2);

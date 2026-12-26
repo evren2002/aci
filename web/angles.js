@@ -41,7 +41,7 @@ async function check() {
     const fields = Object.fromEntries(EDIT.map(f => [f, set.angles[key][f]]));
     let text = "Kontrol çalışmadı", level = "warn";
     try {
-      const { flags } = await post("/api/analyze", { ...fields, market: set.market });
+      const { flags } = await post("/aci/api/analyze", { ...fields, market: set.market });
       level = flags.some(f => f.level === "block") ? "bad" : flags.length ? "warn" : "ok";
       text = flags.length ? flags.map(f => f.title + (f.level === "block" ? ": bu haliyle yayınlama" : ": dikkat")).join(", ") : "Kontrol: sorunlu ifade bulunmadı";
     } catch { /* metin yukarıda hazır */ }
@@ -89,7 +89,7 @@ async function generate(e) {
   const tick = () => status(`Beş açı yazılıyor, ${Math.round((Date.now() - start) / 1000)} sn`);
   tick(); const timer = setInterval(tick, 1000);
   try {
-    const { angles } = await post("/api/generate", input, { "X-Demo-Code": encodeURIComponent($("code").value) });
+    const { angles } = await post("/aci/api/generate", input, { "X-Demo-Code": encodeURIComponent($("code").value) });
     show({ ...input, angles, brand: "", sample: false });
     status("Hazır. Metinleri düzenleyebilirsin.");
   } catch (err) { status(err.message); }
