@@ -59,5 +59,3 @@ Testler: `.venv/bin/pip install pytest httpx && .venv/bin/python -m pytest`
 - Önizlemeler temsilidir; satır kesme yerleri cihaza göre değişir.
 - "Neden işleyebilir" bölümü bir varsayımdır. Hangi açının kazandığını reklam verisi gösterir.
 - Saatlik sınır sunucu belleğindedir ve sunucu yenilenince sıfırlanır. Asıl bütçe koruması API hesabındaki harcama limitidir.
-
-Claude Code ile geliştirildi.
